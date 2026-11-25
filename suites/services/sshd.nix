@@ -1,6 +1,6 @@
 {
   nixos = [
-    ../../nixos/profiles/serveice/sshd.nix
+    ../../nixos/profiles/services/sshd.nix
   ];
   home = [ ];
 }

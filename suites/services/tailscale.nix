@@ -1,6 +1,6 @@
 {
   nixos = [
-    ../../nixos/profiles/serveice/tailscale.nix
+    ../../nixos/profiles/services/tailscale.nix
   ];
   home = [ ];
 }

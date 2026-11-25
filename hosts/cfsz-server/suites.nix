@@ -1,7 +1,6 @@
-{ suites, lib, internal, ... }: {
-  imports = lib.flatten [
-    suites.develop.home
-    suites.services.flatpak
+{ suites, lib, internal, ... }:
+  internal.loadSuites lib [
+    suites.develop
+    suites.services.tailscale
     suites.services.sshd
-  ];
-}
+  ]
