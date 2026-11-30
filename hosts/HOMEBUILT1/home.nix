@@ -6,5 +6,9 @@
     suites.generic-linux.home
     suites.develop.home
     suites.vimextra.home
+    suites.browser.home
   ];
+
+  programs.firefox.package = null;
+  programs.chromium.package = null;
 }
