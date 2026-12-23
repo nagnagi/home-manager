@@ -1,7 +1,7 @@
 { pkgs, lib, suites, ... }: {
   home.username = "nag";
   home.homeDirectory = "/home/nag";
-  home.stateVersion = "26.05";
+  home.stateVersion = "26.11";
 
   imports = lib.flatten [
     suites.generic-linux.home
