@@ -14,7 +14,7 @@
     output = {
       eDP-1 = {
         mode = "2160x1440@600.0Hz";
-        scale = "1.25";
+        scale = "1.2";
         bg = "${pkgs.sway}/share/backgrounds/sway/Sway_Wallpaper_Blue_2048x1536.png fill";
       };
     };
