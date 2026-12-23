@@ -12,4 +12,7 @@
       email = "nag.nagipon@gmail.com";
     };
   };
+  systemd.user.sessionVariables = {
+    PATH = "$HOME/.nix-profile/bin:$PATH";
+  };
 }
