@@ -7,16 +7,30 @@ HISTSIZE=10000
 SAVEHIST=10000
 
 setopt hist_ignore_space
+setopt hist_ignore_all_dups
+setopt hist_ignore_dups
+setopt hist_reduce_blanks
+setopt inc_append_history
+setopt share_history
+setopt extended_history
+
 setopt autocd
-setopt AUTO_PUSHD
-setopt PUSHD_IGNORE_DUPS
+setopt auto_pushd
+setopt pushd_ignore_dups
+
+setopt extended_glob
+setopt glob_dots
+setopt null_glob
+
 setopt correct
+setopt correct_all
+setopt interactive_comments
 
 bindkey -e
 
 # bindkey -v
 # set -o vi
-# 
+#
 # bindkey -M viins '^A' beginning-of-line
 # bindkey -M viins '^E' end-of-line
 # bindkey -M viins '^F' forward-char
