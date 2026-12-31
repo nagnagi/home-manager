@@ -13,11 +13,15 @@
   wayland.windowManager.sway.config = {
     output = {
       eDP-1 = {
-        mode = "2160x1440@600.0Hz";
+        mode = "2160x1440@60.0Hz";
         scale = "1.2";
         bg = "${pkgs.sway}/share/backgrounds/sway/Sway_Wallpaper_Blue_2048x1536.png fill";
       };
     };
+  };
+
+  systemd.user.sessionVariables = {
+    TERMINAL = "footclient";
   };
 
   programs.emacs.package = pkgs.emacs-pgtk;
